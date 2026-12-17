@@ -1,0 +1,10 @@
+strokes.txt — stroke shapes and stroke order for the characters used in Shanshui.
+
+Taken from Make Me a Hanzi (https://github.com/skishore/makemeahanzi), file graphics.txt,
+which is derived from Arphic PL KaitiM GB and Arphic PL UKai fonts (Copyright (C) 1999 Arphic Technology Co., Ltd.).
+
+Modification notice (APL section 2a): on 2026-12-17 this file was produced from graphics.txt by keeping only
+the lines for characters used in the Shanshui course; the kept lines are unchanged.
+
+This file is licensed under the Arphic Public License (see ARPHICPL.TXT next to it).
+It is freely available at https://shanshui-app.netlify.app/data/strokes.txt
