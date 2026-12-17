@@ -1,0 +1,30 @@
+:root { --paper: #F3EBDA; --shade: #E8DDC6; --ink: #22252A; --ink-soft: #5E6268; --cinnabar: #C0392B; --jade: #4E7D6B; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; line-height: 1.7; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+header { padding: 28px 0 0; }
+header .inner { display: flex; align-items: center; justify-content: space-between; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.logo img { width: 40px; height: 40px; border-radius: 10px; }
+.logo b { font-size: 26px; font-weight: 600; letter-spacing: .02em; }
+.logo span { color: var(--ink-soft); font-size: 17px; }
+nav a { color: var(--ink-soft); text-decoration: none; margin-left: 20px; font-size: 15px; }
+nav a:hover, nav a.on { color: var(--cinnabar); }
+.mountains { display: block; width: 100%; height: 150px; margin-top: 8px; }
+main { padding: 8px 0 40px; }
+h1 { font-size: 2.2rem; font-weight: 600; margin-bottom: 4px; }
+.updated { display: inline-block; font-size: 14px; color: var(--paper); background: var(--cinnabar); padding: 2px 10px; border-radius: 4px; margin: 6px 0 28px; }
+h2 { font-size: 1.3rem; font-weight: 600; margin: 34px 0 10px; }
+p, li { color: var(--ink-soft); font-size: 16.5px; margin-bottom: 14px; }
+ul { margin: 0 0 18px 24px; }
+li { margin-bottom: 6px; }
+a { color: var(--cinnabar); }
+.callout { border-left: 3px solid var(--cinnabar); background: var(--shade); padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 22px 0; }
+.callout p { color: var(--ink); margin: 0; }
+.seal { display: inline-block; writing-mode: vertical-rl; background: var(--cinnabar); color: var(--paper); padding: 8px 5px; border-radius: 4px; font-size: 18px; letter-spacing: .1em; }
+.hero { text-align: center; padding: 30px 0 10px; }
+.hero h1 { font-size: 2.8rem; }
+.hero .hanzi { font-size: 64px; line-height: 1; }
+.hero p { font-size: 19px; max-width: 520px; margin: 14px auto; }
+footer { border-top: 1px solid var(--shade); padding: 26px 0 40px; text-align: center; font-size: 14px; color: var(--ink-soft); }
+@media (max-width: 600px) { h1 { font-size: 1.8rem; } nav a { margin-left: 12px; } .logo span { display: none; } }
